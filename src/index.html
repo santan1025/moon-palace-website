@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moon Palace Family Restaurant & Bar, Airoli, Navi Mumbai</title>
+<meta name="description" content="Walk into Moon Palace in 3D, read the full menu with prices, and book a table on WhatsApp. Family restaurant and bar in Sector 4, Airoli, Navi Mumbai.">
+<meta name="theme-color" content="#12241f">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="table.css">
+<script>try{var s=JSON.parse(localStorage.mp||'{}'),h=document.documentElement;s.size&&(h.dataset.size=s.size);s.contrast&&(h.dataset.contrast='high');if(s.still||(s.still===undefined&&matchMedia('(prefers-reduced-motion: reduce)').matches))h.dataset.still='on'}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Moon Palace Family Restaurant & Bar","url":"https://moonpalaceairoli.in/","telephone":"+917021828125","servesCuisine":["Indian","Chinese","Continental"],"address":{"@type":"PostalAddress","streetAddress":"Plot No. 14, Sector 4, Airoli","addressLocality":"Navi Mumbai","addressRegion":"Maharashtra","postalCode":"400708","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":19.1521682,"longitude":72.9998417},"hasMap":"https://maps.app.goo.gl/JZD3W7q7Dmu9Dkt6A"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top">
+ <a class="brand" href="#main"><img src="assets/logo.png" alt="" width="520" height="444"><span>Moon Palace</span></a>
+ <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu and pages</button>
+ <nav id="nav" aria-label="Main">
+  <ul>
+   <li><a href="#walk">Walk in</a></li><li><button type="button" data-visit="0">Sit at a table</button></li><li><a href="#menu">Food menu</a></li><li><a href="#buffet">Buffet and parties</a></li><li><a href="#place">About</a></li><li><a href="#find">Find us</a></li>
+   <li><button type="button" id="openSettings">Display settings</button></li>
+   <li><a class="btn" href="#book">Book a table</a></li>
+  </ul>
+ </nav>
+</header>
+
+<main id="main" tabindex="-1">
+<section class="walk" id="walk" aria-label="A walk through Moon Palace">
+ <div class="stage">
+  <img class="poster" src="assets/poster.webp" alt="" fetchpriority="high">
+  <canvas id="scene" role="img" aria-label="3D model of Moon Palace. It starts on the street at night in front of the lit building and moves inside as you scroll. Each stop is described in the text."></canvas>
+  <div class="tools" role="group" aria-label="3D view controls">
+   <button type="button" data-turn="-1">Look left</button>
+   <button type="button" data-turn="1">Look right</button>
+   <button type="button" id="still" aria-pressed="false">Stop motion</button>
+   <a href="#menu">Skip the walk</a>
+  </div>
+ </div>
+ <div class="stops">
+  <section class="stop" id="street"><div class="panel hero">
+   <h1>Moon Palace</h1>
+   <p class="lead">Family restaurant and bar behind the three tall arches in Sector 4, Airoli.</p>
+   <p class="acts"><button type="button" class="btn" data-visit="0">Sit at a table and order</button> <a class="btn line" href="#menu">See menu and prices</a></p>
+   <fieldset class="lights"><legend>Change the building lights</legend>
+    <label><input type="radio" name="lights" value="tiranga" checked><span>Tricolour</span></label>
+    <label><input type="radio" name="lights" value="white"><span>Warm white</span></label>
+    <label><input type="radio" name="lights" value="purple"><span>Purple</span></label></fieldset>
+   <p class="hint">Scroll to walk in.</p>
+  </div></section>
+  <section class="stop" id="door"><div class="panel">
+   <h2>Up the steps, under the paper lanterns</h2>
+   <p>The door is on the right of the terrace, past the palms and the lamp posts. We open at 10 in the morning and serve until midnight.</p>
+   <p class="note">The entrance has steps. If you use a wheelchair or find steps hard, <a href="tel:+917021828125">call 70218 28125</a> before you come so the staff can help.</p>
+  </div></section>
+  <section class="stop" id="room"><div class="panel">
+   <h2>Carved walls, gold mirrors, painted lamps</h2>
+   <p>The main dining room has a long striped sofa down one side, so a big family can sit together. Stacked ceramic lamps in orange, blue and green hang over the tables.</p>
+  </div></section>
+  <section class="stop" id="arches"><div class="panel">
+   <h2>The green wall, for longer evenings</h2>
+   <p>Arched mirrors, gold blossom and a deep leather sofa. Birthdays, kitty parties, office dinners and other private events are all welcome.</p>
+   <p class="acts"><a class="btn" href="#buffet">Plan a party</a></p>
+  </div></section>
+  <section class="stop" id="table"><div class="panel">
+   <h2>Your table is laid</h2>
+   <p>Pick a dish to look closer.</p>
+   <div class="dishes" role="group" aria-label="Dishes on the table">
+    <button type="button" data-dish="dal" data-t="Dal Makhani, ₹275. Black dal with butter and cream, served in a copper bucket.">Dal Makhani</button>
+    <button type="button" data-dish="butter" data-t="Butter Chicken, ₹850 full or ₹520 half. Chicken in a tomato and butter gravy.">Butter Chicken</button>
+    <button type="button" data-dish="biryani" data-t="Hyderabadi Dum Biryani, ₹450 with chicken. Veg, paneer and mutton are on the menu too.">Dum Biryani</button>
+    <button type="button" data-dish="naan" data-t="Naan, ₹60 plain, ₹80 butter, ₹120 garlic, ₹150 cheese.">Naan</button>
+    <button type="button" data-dish="gulab" data-t="Gulab Jamun, ₹120. With rabdi it is ₹250.">Gulab Jamun</button>
+   </div>
+   <p class="dishout" aria-live="polite">Everything on this table is on the menu below.</p>
+   <p class="acts"><button type="button" class="btn" data-visit="0">Choose my own table</button></p>
+  </div></section>
+ </div>
+</section>
+
+<section class="floors" id="floors" aria-labelledby="floors-h"><div class="wrap">
+ <div><h2 id="floors-h">Pick a floor, sit down, order</h2>
+  <p>Choose any table in the 3D restaurant and open the menu card. Your dishes appear on the table, and you can book it with the same order.</p>
+</div>
+ <ul>
+  <li><div><h3>Rooftop</h3><p>Red sofas and potted plants under the open sky. 6 tables.</p></div><button type="button" class="btn line" data-visit="3">Sit on the rooftop</button></li>
+  <li><div><h3>Second floor</h3><p>The flower mural, long family tables and the buffet. 9 tables.</p></div><button type="button" class="btn line" data-visit="2">Sit on the second floor</button></li>
+  <li><div><h3>Middle floor</h3><p>The kitchen: tandoor, curry range, woks and the serving counter.</p></div><button type="button" class="btn line" data-visit="1">Look inside the kitchen</button></li>
+  <li><div><h3>Ground floor</h3><p>The main dining room with the striped sofa and the green wall. 13 tables.</p></div><button type="button" class="btn line" data-visit="0">Sit on the ground floor</button></li>
+ </ul></div></section>
+
+<section class="menu" id="menu" aria-labelledby="menu-h"><div class="card">
+ <div class="mhead">
+  <h2 id="menu-h">The full menu</h2>
+  <p>{{TOTAL}} dishes from the printed menu, with prices in rupees. Tell the staff about allergies before you order.</p>
+  <p class="key"><span class="mk v"></span> Veg <span class="mk n"></span> Non-veg <span class="kx">Dishes without a mark are not labelled on the printed menu, so please ask.</span></p>
+ </div>
+ <form class="mfilter" role="search" onsubmit="return false">
+  <div><label for="q">Search dishes</label><input id="q" type="search" autocomplete="off" placeholder="For example, biryani"></div>
+  <fieldset><legend>Show</legend>
+   <label><input type="radio" name="diet" value="all" checked><span>All dishes</span></label>
+   <label><input type="radio" name="diet" value="v"><span>Veg</span></label>
+   <label><input type="radio" name="diet" value="n"><span>Non-veg</span></label></fieldset>
+  <div class="jump"><label for="jump">Go to section</label><select id="jump"><option value="">Choose a section</option>{{CATOPTS}}</select></div>
+  <p id="count" role="status">Showing all {{TOTAL}} dishes.</p>
+ </form>
+ <div class="mbody">
+  <nav class="cats" aria-label="Menu sections"><ul>{{CATNAV}}</ul></nav>
+  <div class="lists">{{MENU}}
+  <p id="none" hidden>No dish matches that. Try a shorter word, or <a href="tel:+917021828125">call and ask the kitchen</a>.</p></div>
+ </div>
+</div></section>
+
+<section class="buffet" id="buffet" aria-labelledby="buffet-h"><div class="wrap">
+ <div><h2 id="buffet-h">Buffet from ₹499, all inclusive</h2>
+  <p>Come hungry and bring everyone. Ask when you book which day and time your buffet price applies to.</p>
+  <p>Ordering from the menu instead? There is up to 15% off à la carte. Ask the staff which dishes it covers.</p>
+  <p class="acts"><a class="btn" href="#book">Book for the buffet</a></p></div>
+ <div><h3>Parties and private events</h3>
+  <ul class="plist"><li>Birthday parties</li><li>Kitty parties</li><li>Corporate dinners</li><li>Family celebrations</li></ul>
+  <p>Send the date and the number of guests to start planning.</p>
+  <p class="acts"><a class="btn line" href="https://wa.me/917021828125?text=Hello%2C%20I%20want%20to%20plan%20a%20party%20at%20Moon%20Palace." target="_blank" rel="noopener">Plan a party on WhatsApp (opens new tab)</a></p></div>
+</div></section>
+
+<section class="place" id="place" aria-labelledby="place-h"><div class="wrap">
+ <h2 id="place-h">The real place</h2>
+ <figure class="f1"><img src="assets/dining-room.webp" width="1080" height="720" loading="lazy" alt="The dining room: a striped sofa along a carved cream wall with gold mirrors, tables with black and white striped mats, stacked orange and blue ceramic lamps, and two round plaster rosettes on the far wall."><figcaption>The main dining room</figcaption></figure>
+ <figure class="f2"><img src="assets/building.webp" width="582" height="465" loading="lazy" alt="Moon Palace at night. Three tall arched windows between white columns, lit orange, white and green, above a yellow Moon Palace sign."><figcaption>The building at night, Sector 4, Airoli</figcaption></figure>
+ <div class="founder"><img src="assets/gajanan-pawar.webp" width="720" height="720" loading="lazy" alt="Gajanan Pawar, founder of Moon Palace, in a navy suit.">
+  <div><h3>Gajanan Pawar, founder</h3>
+  <blockquote><p>“Good food becomes even more special when shared with the people we care about.”</p></blockquote>
+  <p>He opened Moon Palace as a place where families, friends and colleagues can sit down together, with Indian, Chinese and Continental food under one roof.</p>
+  <p><a href="https://maps.app.goo.gl/JZD3W7q7Dmu9Dkt6A" target="_blank" rel="noopener">Rated 4.6 from 2,265 Google reviews (opens new tab)</a><br><small>Checked on 25 December 2026.</small></p></div></div>
+</div></section>
+
+<section class="visit" aria-label="Book and find us"><div class="wrap">
+ <div id="book"><h2>Book a table</h2>
+  <p>Fill this in and WhatsApp opens with your message ready. You press send, and the restaurant replies to confirm.</p>
+  <form id="bookForm" novalidate>
+   <div class="fld w2"><label for="bn">Your name</label><input id="bn" name="name" autocomplete="name" required><p class="err" id="bn-e"></p></div>
+   <div class="fld"><label for="bd">Date</label><input id="bd" name="date" type="date" required><p class="err" id="bd-e"></p></div>
+   <div class="fld"><label for="bt">Time <span>(10 AM to midnight)</span></label><input id="bt" name="time" type="time" required><p class="err" id="bt-e"></p></div>
+   <div class="fld"><label for="bg">Number of guests</label><input id="bg" name="guests" type="number" inputmode="numeric" min="1" max="300" required><p class="err" id="bg-e"></p></div>
+   <div class="fld"><label for="bo">Occasion <span>(optional)</span></label><select id="bo" name="occ"><option value="">No special occasion</option><option>Buffet</option><option>Birthday</option><option>Kitty party</option><option>Corporate dinner</option><option>Other celebration</option></select></div>
+   <div class="fld w2"><label for="bx">Anything we should know? <span>(optional)</span></label><textarea id="bx" name="note" rows="3" aria-describedby="bx-h"></textarea><p class="help" id="bx-h">For example help with the steps, a high chair, or food allergies.</p></div>
+   <p class="w2"><button class="btn" type="submit">Open WhatsApp with my booking</button></p>
+   <p class="w2 done" id="bookOut" role="status"></p>
+  </form></div>
+ <div id="find"><h2>Find us</h2>
+  <address>Moon Palace Family Restaurant & Bar<br>Plot No. 14, Sector 4, Airoli<br>Navi Mumbai, Maharashtra 400708</address>
+  <p class="acts"><a class="btn line" href="https://maps.app.goo.gl/JZD3W7q7Dmu9Dkt6A" target="_blank" rel="noopener">Open in Google Maps (new tab)</a></p>
+  <dl><dt>Hours</dt><dd>10 AM to midnight. Call first on holidays.</dd>
+   <dt>Phone</dt><dd><a href="tel:+917021828125">70218 28125</a><br><a href="tel:+919152020666">91520 20666</a></dd>
+   <dt>WhatsApp</dt><dd><a href="https://wa.me/917021828125" target="_blank" rel="noopener">Message 70218 28125 (new tab)</a></dd>
+   <dt>Parking</dt><dd>Parking is available for guests.</dd>
+   <dt>Getting in</dt><dd>There are steps at the entrance. Call ahead if you need help.</dd></dl></div>
+</div></section>
+
+<section class="faq" aria-labelledby="faq-h"><div class="wrap"><h2 id="faq-h">Before you come</h2><div>
+ <details><summary>Is there vegetarian, vegan or gluten-free food?</summary><p>Yes to all three. The menu above can show only veg dishes. For vegan or gluten-free food, tell the staff when you order.</p></details>
+ <details><summary>Do I need to book?</summary><p>Booking is a good idea on weekends and at busy hours. Call, or use the form on this page.</p></details>
+ <details><summary>Is it all right to bring children?</summary><p>Yes. Moon Palace is a family restaurant and guests of all ages are welcome.</p></details>
+ <details><summary>What does the bar serve?</summary><p>Cocktails, wine, beer and spirits, along with mocktails.</p></details>
+ <details><summary>Can I get takeaway or delivery?</summary><p>Yes. Call 70218 28125 to order.</p></details>
+ <details><summary>Is there live music?</summary><p>On some evenings. Call to ask what is on this week.</p></details>
+</div></div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+ <p><b>Moon Palace Family Restaurant & Bar</b><br>Plot No. 14, Sector 4, Airoli, Navi Mumbai 400708</p>
+ <p>The 3D rooms are a model made from photos. Real tables and layout may differ.</p>
+ <p><a href="#walk">Back to the street</a></p>
+</div></footer>
+
+<nav class="quick" aria-label="Quick contact"><a href="tel:+917021828125">Call</a><a href="https://wa.me/917021828125?text=Hello%2C%20I%20want%20to%20book%20a%20table." target="_blank" rel="noopener">WhatsApp<span class="sr"> (opens new tab)</span></a><a href="#book">Book</a></nav>
+
+<dialog id="settings" aria-labelledby="set-h"><form method="dialog">
+ <h2 id="set-h">Display settings</h2>
+ <fieldset><legend>Text size</legend>
+  <label><input type="radio" name="size" value="" checked><span>Normal</span></label><label><input type="radio" name="size" value="l"><span>Large</span></label><label><input type="radio" name="size" value="xl"><span>Extra large</span></label></fieldset>
+ <label class="chk"><input type="checkbox" id="setC"> High contrast colours</label>
+ <label class="chk"><input type="checkbox" id="setS"> Stop motion in the 3D walk</label>
+ <p>Your choices are saved on this device.</p>
+ <button class="btn">Close settings</button></form></dialog>
+<dialog id="visit3d" aria-labelledby="vtop">
+ <div class="vbar"><p id="vtop">Ground floor</p><div class="vt"><button type="button" data-vturn="-1">Look left</button><button type="button" data-vturn="1">Look right</button><button type="button" id="vclose">Leave the restaurant</button></div></div>
+ <div id="vview"></div><div id="vpanel"></div><p id="vsay" class="sr" role="status"></p></dialog>
+<dialog id="card" aria-label="Menu card">
+ <div class="ctop"><label class="sr" for="cgo">Go to section</label><select id="cgo"></select><p id="cpos" role="status"></p></div>
+ <div id="cbook"></div>
+ <div class="cbar"><button type="button" id="cprev">Previous page</button><button type="button" id="cnext">Next page</button><p id="ccount"></p><button type="button" id="cundo" hidden>Undo last</button><button type="button" class="btn" id="cdone">Close the card</button></div><p id="csay" class="sr" role="status"></p></dialog>
+<script src="menu-data.js" defer></script><script src="page.js" defer></script><script src="table.js" defer></script>
+</body></html>

@@ -1,0 +1,342 @@
+# Soups | m
+Roasted Tamatar Tulsi Ka Shorba||160|v
+Murgh Shahi Shorba||170|n
+Chef Special Paya Shorba||250|n
+Chettinad Spicy Crab Meat Soup||250|n
+Burmese Khaosuey|Veg/Chicken|350/480
+Classic Asian Soup||250|?
+At Treasure Soup|Chicken/Prawn|250/270|n
+Lemon Coriander|Veg/Chicken/Prawn|260/290/360
+Tom Yum|Veg/Chicken/Prawn|210/220/310
+Tom Kha|Veg/Chicken/Prawn|210/220/310
+Clear Soup|Veg/Chicken/Prawn|180/210/250
+Manchow Soup|Veg/Chicken/Prawn|210/260/320
+Hot & Sour Soup|Veg/Chicken/Prawn|210/240/310
+Wonton Soup|Veg/Chicken|230/250
+Dragon Soup|Veg/Chicken|210/230
+Malaysian Soup|Veg/Chicken|210/230
+Sweet Corn|Veg/Chicken|210/230
+Spicy Crab Soup||310|n
+Mix Sea Food Soup||320|n
+Cream of Mushroom Soup||190|v
+Smoked Tomato Soup||190|v
+Cream of Chicken Soup||210|n
+Cream of Broccoli Soup||210|v
+# Quick bites, veg | v
+Corn Cheese Balls||350
+Jalapeno Cheese Poppers||380
+Paneer Corn Croquettes||350
+Spinach Cheese Roll||370
+Zucchini Tater Tots||370
+Potato Cottage Cheese Thai Nuggets||370
+Paneer Bread Roll||280
+Garlic Bread||220
+Cheese Garlic Bread||250
+Cheese Bruschetta||280
+Cheese Chili Toast||240
+French Fry||220
+French Fry Peri Peri||250
+Paneer Satay||350
+# Quick bites, non-veg | n
+Fish & Chips||550
+Chicken Pop Corn||350
+Chicken Wings in BBQ Sauce||410
+Chicken Nuggets||390
+Fish Finger||500
+Chicken Satay||400
+Chicken Cheese Bruschetta||380
+# Tandoor, veg | v
+Stuffed Lahori Mushroom||290
+Achari Mushroom||290
+Mushroom Tikka||310
+Paneer Nawabi Tikka||370
+Jodhpuri Paneer Tikka||370
+Paneer Ka Shola||360
+Paneer Achari Tikka||340
+Awadhi Paneer Tikka||350
+Veg Sheekh Kebab||310
+Makkai Malai Seekh Kebab||310
+Paneer Pahadi Kebab||350
+Hara Bhara Kebab||280
+Chhupa Rustam||280
+Kandhari Tikkiya||290
+# Tandoor, non-veg | n
+Chicken Tandoori (red, white or green)|Full/Half|600/350
+Afghani Tandoori|Full/Half|650/390
+Za'atar Chicken Tikka||399
+Bharwa Tangdi Tandoori||490
+Reshmi Kebab||380
+Malai Tikka Chicken||380
+Tangdi Kulfi Kebab||450
+Lucknowi Murgh Tikka||400
+Murgh Seekh Kebab||380
+Chicken Tikka Bemishal||400
+Lucknowi Murgh Tangdi||450
+Murgh Pahadi Kebab||380
+Murgh Dilkhush Kebab||450
+Murgh Rozali Kebab||420
+Tandoori Egg||250
+Macchi Tikka (basa or rawas)||APS
+Tandoori Grilled (rawas or basa)||APS
+Fish Amritsari||APS
+Prawns Tikka||APS
+# Platters | m
+Tandoori Kebab Platter Veg (20)||1100|v
+Tandoori Kebab Platter Chicken (20)||1700|n
+Chinese Veg Platter (5 types)||900|v
+Chinese Chicken Platter (5 types)||1200|n
+Tandoori Platter Sea Food (5 types)||2200|n
+Non-veg Mix Platter (chicken, mutton, fish)||2400|n
+# Rawa and tawa fish | n
+Surmai Rawa Fry||APS
+Surmai Tawa Fry||APS
+Bombay Duck||APS
+Prawns Tawa Fry||APS
+Tawa Fry Pomfret||APS
+Deep Fry Pomfret||APS
+Tandoori Grilled Pomfret||APS
+# Amritsari soya chaap | v
+Tandoori Chaap||260
+Tandoori Malai Chaap||260
+Achari Chaap||260
+Amritsari Special Chaap||280
+Tawa Masala Chaap||290
+Kali Miri Chaap on Tawa||320
+# Chinese starters, veg | v
+Broccoli & Baby Corn Hunan||290
+Mushroom Stir Fry||380
+Chilli Roasted Potato||280
+Veg Spring Roll||290
+Paneer Chilli||280
+Paneer Szechuan Chilli||290
+Kung Pao Paneer||300
+Veg Manchurian||260
+Crispy Corn Chilly Paneer||280
+Crispy Corn Peri Peri||320
+Honey Chilli Potato||260
+Crispy Chilli Corn||260
+Noodle Wrapped Paneer||290
+Chilli & Basil Paneer||300
+Humpty Dumpty||310
+Veg Crispy||300
+Paneer Crispy||320
+Veg 65||300
+Mushroom Chilli||320
+Paneer 65||340
+# Chinese starters, non-veg | n
+Chicken Chilli (dry or gravy)||380
+Kungpao Chicken||400
+Green Pepper Chicken||380
+Roasted Pepper Wings||400
+Malaysian Spicy Chicken||380
+Sesame Chicken||390
+Chicken Lollipop (dry or semi gravy)||400
+Chicken Spring Roll||380
+Crispy Sambal Basa||APS
+Sweet & Sour (basa, rawas or prawn)||APS
+Black Pepper (basa, rawas or prawn)||APS
+Sesame Prawn Toast||APS
+Butter Garlic Prawns||APS
+Prawns Koli Wada||APS
+Martini Prawns||APS
+Thai Lemon Prawns||APS
+Chilli Prawns||APS
+Chicken in Basil Sauce||380
+Chicken in Black Bean Sauce|Dry/Gravy|390/430
+Chicken in Hunan Sauce|Dry/Gravy|380/420
+Chicken Crispy||380
+Chicken 65||380
+Chicken Hot Garlic|Dry/Gravy|380/420
+Chicken in BBQ Sauce|Dry/Semi gravy|380/420
+Chicken Lollipop in BBQ Sauce||410
+# Momos | m
+Steamed Momo|Veg/Chicken|190/250
+Fried Momo|Veg/Chicken|200/260
+Tangy Momo with baked tomato sauce|Steamed/Fried|260/290|?
+Cheesy Momo with baked cheese sauce|Steamed/Fried|280/330|?
+Peri Peri Momo|Steamed/Fried|250/300|?
+Tandoori Momo|Steamed/Fried|220/250|?
+Afghani Momo|Steamed/Fried|240/280|?
+# Open bao | m
+Chilli Basil Bao|Veg/Chicken/Prawn|220/260/350
+Schezwan Bao|Veg/Chicken/Prawn|210/250/350
+Crispy Fried Bao|Veg/Chicken/Prawn|250/280/380
+Butter Chicken Bao||350|n
+Chicken Chilli Bao||320|n
+Chicken Tikka Bao||320|n
+# Salads, raita and papad | m
+Green Salad||150|v
+Greek Salad||160|v
+Caesar Salad|Veg/Chicken|190/220
+Russian Salad||180|?
+Pasta Salad|Veg/Chicken|180/210
+Classic Chicken Salad||230|n
+Tandoori Chicken Salad||210|n
+Raita|Mix veg/Boondi/Pineapple|110/100/120|v
+Plain Curd||90|v
+Papad|Roasted/Fried/Masala|50/50/70|v
+Khichiya Papad|Fried/Roasted/Masala|120/150/190|v
+# Indian mains, veg | v
+Aloo Matar||280
+Aloo Jeera Bell Pepper||280
+Methi Matar Malai||300
+Veg Kofta||360
+Veg Makhanwala||320
+Mix Veg Tawa||280
+Dhingri Dholma||310
+Diwani Handi Hyderabadi||310
+Veg Kolhapuri||320
+Veg Jalfrezi||320
+Veg Maratha||320
+Hyderabadi Gobhi Mutter Kheema||280
+Sabzi Sikham Puri||350
+Paneer Highway Butter Masala||350
+Paneer Mutter||360
+Paneer Lachhedar||360
+Paneer Khurchan||360
+Paneer Saag Wala||360
+Paneer Kaju Masala||450
+Kaju Masala||450
+Kumbh Makai Paneer||350
+Paneer Tikka Lababdar||360
+Paneer Shahi Nawabi||360
+Amritsari Paneer||350
+Paneer Makhani||380
+Paneer Do Pyaza||350
+Paneer Mumtaz||400
+Paneer Butter Masala||360
+Malai Kofta||410
+Paneer Mushroom Masala||350
+Veg Handi||420
+Paneer Handi||510
+Lehsuni Palak Methi||320
+Paneer Methi Chaman||360
+Paneer Musallam||490
+Dal Maharaja||380
+Dal Makhani||275
+Dal|Tadka/Fry|240/220
+# Indian mains, non-veg | n
+Butter Chicken|Full/Half|850/520
+Amritsari Murgh||420
+Patiale Da Murgh||440
+Murgh Tikka Masala||450
+Hyderabadi Methi Chicken||420
+Dakshin Chicken Curry||420
+Murgh Kadhai||410
+Lagan Ka Murgh||410
+Chicken Do Pyaza||450
+Murgh Mumtaz||500
+Murgh Musallam|Full/Half|1000/580
+Bachelor Murgh Curry|Full/Half|800/490
+Handi Murgh|Full/Half|1100/530
+Hirwa Masala|Chicken/Mutton/Fish|410/560/APS
+Chicken Lapeta|Full/Half|1000/580
+Chicken Bharta||480
+Egg Masala||290
+Satari Mutton Curry||560
+Mutton Sukkha||550
+Black Mutton Curry||560
+Mutton Rogan Josh||560
+Bhuna Gosht||550
+Rase Wala Meat||520
+Mutton Handi|Full/Half|1390/800
+Prawn Kadhai Masala||APS
+Fish Goan Curry||APS
+Macchi La Jawab (basa, rawas or prawns)||APS
+Macchi Tikka Masala (basa or prawns)||APS
+Malvani Macchi Curry (basa, rawas or pomfret)||APS
+# Breads | v
+Naan|Plain/Butter/Garlic/Cheese|60/80/120/150
+Roti|Plain/Butter|45/50
+Lachha Paratha|Plain/Butter/Garlic|65/75/85
+Missi Roti|Plain/Butter|65/75
+Rumali Roti|Plain/Butter|90/110
+Stuffed Kulcha|Aloo/Cheese/Paneer|150/180/190
+Stuffed Paratha|Veg/Aloo/Paneer|160/160/190
+Khakhra Butter Rumali|Plain/Masala|150/180
+Kulcha|Plain/Butter|60/70
+Assorted Bread Basket|Plain/Butter|450/550
+Cheese Garlic Naan|Plain/Butter|160/180
+# Rice and biryani | m
+Hyderabadi Dum Biryani|Veg/Paneer/Chicken/Mutton|350/380/450/510
+Awadhi Biryani|Veg/Paneer/Chicken/Mutton|350/380/450/510
+Paneer Tikka Biryani||400|v
+Chicken Tikka Biryani||450|n
+Chicken Dum Biryani||450|n
+Veg Dum Biryani||350|v
+Chicken Biryani||400|n
+Seafood Biryani|Prawns/Basa/Rawas|650/550/600|n
+Egg Biryani||380|n
+Mix Veg Pulav||320|v
+Navratan Pulav||320|v
+Dal Khichdi||300|v
+Palak Khichdi||300|v
+Steam Rice||230|v
+Jeera Rice||250|v
+Green Peas Pulav||280|v
+# Chinese rice and noodles | m
+Fried Rice|Veg/Egg/Chicken/Prawn|290/300/320/410
+Szechwan Fried Rice|Veg/Egg/Chicken/Prawn|310/300/340/430
+Hunan Fried Rice|Veg/Egg/Chicken/Prawn|300/310/320/430
+Singapore Fried Rice|Veg/Egg/Chicken/Prawn|300/310/320/430
+Burnt Garlic Rice|Veg/Egg/Chicken/Prawn|300/310/320/430
+Hong Kong Rice or Noodle|Veg/Egg/Chicken/Prawn|300/310/320/430
+Chopper Rice|Veg/Egg/Chicken/Prawn|350/370/400/450
+Shelfa Rice|Chicken/Prawn|400/500|n
+1000 Rice|Veg/Chicken/Prawn|380/450/500
+Pot Rice|Veg/Chicken/Prawn|400/450/500
+Roasted Sesame Chilli Pot Rice|Veg/Chicken/Prawn|400/450/500
+Combination of Rice & Noodles|Veg/Chicken/Prawn|400/450/500
+Manchurian Rice with Gravy|Veg/Chicken/Prawn|400/450/500
+Hakka Noodle|Veg/Egg/Chicken/Prawn|300/310/320/430
+Szechwan Noodle|Veg/Egg/Chicken/Prawn|310/320/330/450
+Hunan Noodle|Veg/Egg/Chicken/Prawn|310/320/330/450
+Singapore Noodle|Veg/Egg/Chicken/Prawn|310/320/330/450
+Burnt Garlic Noodle|Veg/Egg/Chicken/Prawn|310/320/330/450
+Chilli Garlic Noodle or Rice|Veg/Egg/Chicken/Prawn|310/320/330/450
+Malaysian Noodle|Veg/Egg/Chicken/Prawn|310/320/330/450
+Fortune Rice|Veg/Egg/Chicken/Prawn|310/320/330/450
+American Choupsey|Veg/Chicken|320/375
+Chinese Choupsey|Veg/Chicken|320/375
+Korean Rice & Noodles|Veg/Chicken/Prawn|400/450/500
+Pan Fried Noodles|Veg/Chicken/Prawn|310/330/450
+Triple Szechwan Noodle (veg, chicken or prawn)||380 to 500|m
+# Pizza | m
+Margherita Pizza||390|v
+Classic Pizza||390|?
+Paneer Tikka Pizza||420|v
+Tandoori Veggie Pizza||390|v
+Paneer Makhani Pizza||390|v
+Mac N Cheese Pizza||420|v
+Deluxe Veggie Pizza||390|v
+Mexican Green Wave Pizza||390|v
+BBQ Pizza|Paneer/Chicken|390/420
+New York Style Pizza||390|?
+Chicken Tikka Pizza||450|n
+Paneer Chilli Pizza||450|v
+# Pasta and sizzlers | m
+Alfredo Pasta|Veg/Chicken|380/480
+Salsa Rosa Pasta|Veg/Chicken|380/480
+Pesto Pasta|Veg/Chicken|380/480
+Masala Moon Pasta|Veg/Chicken|400/480
+Lasagna|Veg/Chicken|450/550
+Pasta Arrabbiata|Veg/Chicken|380/480
+Cottage Cheese Shashlik Sizzler||450|v
+Paneer Tikka Sizzler||480|v
+Pepperika Smoked Paneer Sizzler||550|v
+Mexican Sizzler||480|?
+Grilled Chicken Sizzler||510|n
+BBQ Chicken Sizzler||530|n
+Grilled Chicken in Pepper Sauce||550|n
+Chicken Steak Sizzler||550|n
+# Desserts and buttermilk | m
+Gulab Jamun with Rabdi||250|v
+Moong Dal Halwa||210|v
+Sizzling Brownie with Ice Cream||275 or 325|?
+Caramel Custard Pudding||210|?
+Gulab Jamun Regular||120|v
+Hot Gulab Jamun with Ice-cream||250|v
+Kulfi Slice (malai, pista, rabdi malai, anjeer badam or roasted almond)||120 or 150|v
+Choice of Ice-cream (vanilla, butterscotch, chocolate, mango, roasted almond or strawberry)||100 or 180|?
+Gadbad Platter|Full/Half|500/300|?
+Buttermilk|Plain/Masala|90/120|v

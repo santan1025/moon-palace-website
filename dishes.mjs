@@ -1,0 +1,6 @@
+// order given dishes at a table through the real page state, then screenshot. usage: node dishes.mjs w h name:table:dish,dish[:mode] ...
+import {chromium} from 'playwright-core';import {pathToFileURL} from 'node:url';
+const b=await chromium.launch({channel:'msedge',args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist']});const [w,h,...js]=process.argv.slice(2);
+await Promise.all(js.map(async j=>{const [n,t,ds,mode]=j.split(':');const p=await b.newPage({viewport:{width:+w,height:+h}});p.on('console',m=>m.type()=='error'&&console.log(n,m.text().slice(0,300)));p.on('pageerror',e=>console.log(n,'ERR',e.stack.slice(0,400)));const U=pathToFileURL('moon-palace/index.html').href;
+await p.goto(U);await p.waitForFunction(()=>window.__visit);await p.evaluate(([t,ds])=>{const o={};__visit.MENU.forEach((c,a)=>c.i.forEach((x,b)=>{if(ds.includes(x[0]))o[a+'.'+b+'.'+Math.max(0,x[1].length>2?x[1].indexOf('Chicken'):0)]=1}));sessionStorage.mpv=JSON.stringify({t:+t,o,fl:0})},[t,ds.split(',')]);
+await p.reload();await p.waitForSelector('.walk.on',{timeout:50000});await p.evaluate(()=>__visit.open());await p.waitForTimeout(3500);if(mode){await p.evaluate(m=>{for(const x of m.split('+'))document.querySelector(x).click()},mode);await p.waitForTimeout(3500)}await p.screenshot({path:`shots/v-${n}.jpg`,type:'jpeg',quality:82});await p.close()}));await b.close();

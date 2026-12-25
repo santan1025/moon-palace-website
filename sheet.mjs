@@ -1,0 +1,2 @@
+import sharp from 'sharp';const [out,cols,w,...n]=process.argv.slice(2);const im=await Promise.all(n.map(x=>sharp(`shots/${x}.jpg`).resize(+w).toBuffer({resolveWithObject:true})));
+const h=Math.max(...im.map(i=>i.info.height)),r=Math.ceil(n.length/cols);await sharp({create:{width:w*cols,height:h*r,channels:3,background:'#888'}}).composite(im.map((i,k)=>({input:i.data,left:(k%cols)*w,top:(k/cols|0)*h}))).jpeg({quality:85}).toFile(`shots/${out}.jpg`);

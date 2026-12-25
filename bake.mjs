@@ -1,0 +1,3 @@
+import {chromium} from 'playwright-core';import {pathToFileURL} from 'node:url';import sharp from 'sharp';
+const b=await chromium.launch({channel:'msedge',args:['--use-angle=d3d11','--ignore-gpu-blocklist']}),p=await b.newPage();p.on('console',m=>m.type()=='error'&&console.log(m.text()));p.on('pageerror',e=>console.log(e.message));await p.addInitScript(()=>window.__bake=1);await p.goto(pathToFileURL('moon-palace/index.html').href);await p.waitForFunction(()=>window.__baked,null,{timeout:50000,polling:200});
+await sharp(Buffer.from((await p.evaluate(()=>__baked)).split(',')[1],'base64')).webp({quality:88}).toFile('src/env.webp');await b.close();

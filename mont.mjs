@@ -1,0 +1,2 @@
+import sharp from 'sharp';const [o,cols,w,h,...f]=process.argv.slice(2);const c=[];for(let i=0;i<f.length;i++)c.push({input:await sharp('shots/v-'+f[i]+'.jpg').resize(+w,+h,{fit:'contain'}).toBuffer(),left:(i%cols)*(+w+6),top:(i/cols|0)*(+h+6)});
+await sharp({create:{width:cols*(+w+6),height:Math.ceil(f.length/cols)*(+h+6),channels:3,background:'#f0f'}}).composite(c).jpeg({quality:85}).toFile('shots/'+o+'.jpg');

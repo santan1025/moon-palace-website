@@ -1,0 +1,3 @@
+import {chromium} from 'playwright-core';import {pathToFileURL} from 'node:url';import sharp from 'sharp';
+const b=await chromium.launch({channel:'msedge',args:['--use-angle=d3d11','--ignore-gpu-blocklist']}),p=await b.newPage({viewport:{width:1600,height:960}});await p.goto(pathToFileURL('moon-palace/index.html').href);await p.waitForSelector('.walk.on');await p.addStyleTag({content:'.stops,.tools,.top{visibility:hidden}'});await p.waitForTimeout(1500);
+const s=await p.screenshot({clip:{x:0,y:76,width:1600,height:884}});await sharp(s).webp({quality:78}).toFile('moon-palace/assets/poster.webp');await b.close();

@@ -1,0 +1,7 @@
+import {chromium} from 'playwright-core';import {pathToFileURL} from 'node:url';
+const b=await chromium.launch({channel:'msedge',args:['--use-angle=d3d11','--ignore-gpu-blocklist']});const p=await b.newPage({viewport:{width:1366,height:768}});
+await p.addInitScript(()=>{window.L=[];const o=performance.now.bind(performance);new MutationObserver(()=>{if(document.querySelector('.walk.on')&&!window.R)window.R=o()}).observe(document,{subtree:true,attributes:true});new PerformanceObserver(l=>l.getEntries().forEach(e=>L.push([e.startTime|0,e.duration|0]))).observe({type:'longtask',buffered:true})});
+await p.goto(pathToFileURL((process.argv[2]||'moon-palace')+'/index.html').href);await p.waitForFunction(()=>window.R,null,{timeout:50000,polling:200});
+console.log('ready ms',await p.evaluate(()=>R|0),'long',JSON.stringify(await p.evaluate(()=>L)),await p.evaluate(()=>{const g=document.createElement('canvas').getContext('webgl2'),e=g.getExtension('WEBGL_debug_renderer_info');return g.getParameter(e.UNMASKED_RENDERER_WEBGL)}));
+const f=async n=>{await p.evaluate(n=>{document.documentElement.style.scrollBehavior='auto';const s=document.querySelectorAll('.stop')[n];scrollTo(0,n?s.getBoundingClientRect().bottom+scrollY-innerHeight:0)},n);await p.waitForTimeout(1200);console.log('stop',n,await p.evaluate(()=>new Promise(r=>{let c=0,t0=performance.now();const k=()=>{c++;const d=performance.now()-t0;d>2000?r((c/d*1000).toFixed(0)+' fps '+JSON.stringify(__scene.info())):requestAnimationFrame(k)};k()})))};
+for(const n of[0,2,4])await f(n);await b.close();
