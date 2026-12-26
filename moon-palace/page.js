@@ -49,4 +49,9 @@ if(!gl)no();else{const s=document.createElement('script');s.src='scene.js';s.one
  onTable:n=>MP.onTable(n),onCard:()=>MP.onCard(),
  offset:()=>MP.offset()||(innerWidth>760?[Math.min(.17,230/innerWidth),0]:[0,.2])});window.__scene=scene;scene.light($('[name=lights]:checked').value);MP.onScene&&MP.onScene();$('#scene').addEventListener('webglcontextlost',e=>{e.preventDefault();no()})}catch(e){console.error(e);no()}},30);
  (window.requestIdleCallback||setTimeout)(()=>document.body.append(s))}
+// scroll reveal — only wire up when user has not requested reduced motion
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const ro=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+ $$('.reveal').forEach(el=>ro.observe(el));
+}
 })();

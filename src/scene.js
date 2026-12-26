@@ -1,4 +1,8 @@
 import * as T from 'three';
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
+import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
+import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
+import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {Font} from 'three/addons/loaders/FontLoader.js';
 import {TextGeometry} from 'three/addons/geometries/TextGeometry.js';
@@ -26,9 +30,17 @@ const B=(o={})=>new T.MeshBasicMaterial({vertexColors:true,...o});
 const tick=()=>new Promise(r=>setTimeout(r));
 export async function start(canvas,api){
 const small=Math.min(innerWidth,innerHeight)<600;
-const R=new T.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance'});
-let dpr=Math.min(devicePixelRatio||1,small?1.6:2);R.setPixelRatio(dpr);R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.08;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;
+const R=new T.WebGLRenderer({canvas,antialias:false,powerPreference:'high-performance'});
+let dpr=Math.min(devicePixelRatio||1,small?1.6:2);R.setPixelRatio(dpr);R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.08;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
 const S=new T.Scene(),cam=new T.PerspectiveCamera(42,1,.05,90);
+S.fog=new T.FogExp2('#0d1a24',0.015);
+// post-processing: MSAA render target → bloom → tone-map output
+const rt=new T.WebGLRenderTarget(1,1,{type:T.HalfFloatType,samples:small?2:4});
+const composer=new EffectComposer(R,rt);
+composer.addPass(new RenderPass(S,cam));
+const bloom=new UnrealBloomPass(new T.Vector2(1,1),0.42,0.5,0.8);
+composer.addPass(bloom);
+composer.addPass(new OutputPass());
 {const c=document.createElement('canvas');c.width=4;c.height=512;const g=c.getContext('2d'),l=g.createLinearGradient(0,0,0,512);l.addColorStop(0,'#0c1c2b');l.addColorStop(.5,'#1d3a46');l.addColorStop(.78,'#54605a');l.addColorStop(1,'#3a3a34');g.fillStyle=l;g.fillRect(0,0,4,512);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;S.background=t}
 // reflections come from a picture of this same room, captured once at build time (bake.mjs)
 const pm=new T.PMREMGenerator(R),strip=new Image();strip.src=envURL;await strip.decode();
@@ -51,7 +63,7 @@ const m={
  pat:M({map:tx.ogee,roughness:.9},both),runner:M({map:X.stripes([['#161616',1],['#f2efe8',1]],256,true),roughness:.6},recv),tan:M({color:'#8c4f22',normalMap:tx.tuft,roughness:.42},both),mustard:M({color:'#a98a2e',normalMap:tx.tuft,roughness:.7},both),
  green:M({map:tx.blossoms,roughness:.85}),ceramic:M({roughness:.16},both),china:M({color:'#f7f4ee',roughness:.18,side:T.DoubleSide},both),steel:M({color:'#d9dcdc',metalness:1,roughness:.2},both),
  tumbler:M({color:'#eaf6f4',transparent:true,opacity:.24,roughness:.02,metalness:.1,side:T.DoubleSide,depthWrite:false}),copper:M({color:'#b8643f',metalness:1,roughness:.26,normalMap:tx.hammered,side:T.DoubleSide},both),
- sign:M({color:'#ffb000',emissive:'#ff9a00',emissiveIntensity:.8,roughness:.5}),meat:M({map:tx.char[0],normalMap:tx.char[1],roughness:.38},both),plain:M({roughness:.55},both),wet:M({roughness:.18},both),blob:new T.MeshBasicMaterial({map:X.radial([[0,'rgba(20,10,4,.75)'],[.55,'rgba(20,10,4,.42)'],[1,'rgba(20,10,4,0)']]),transparent:true,depthWrite:false,vertexColors:true})};
+ sign:M({color:'#ffb000',emissive:'#ff9a00',emissiveIntensity:2.4,roughness:.5}),meat:M({map:tx.char[0],normalMap:tx.char[1],roughness:.38},both),plain:M({roughness:.55},both),wet:M({roughness:.18},both),blob:new T.MeshBasicMaterial({map:X.radial([[0,'rgba(20,10,4,.75)'],[.55,'rgba(20,10,4,.42)'],[1,'rgba(20,10,4,0)']]),transparent:true,depthWrite:false,vertexColors:true})};
 m.tan.normalScale.set(.9,.9);m.dam.normalScale.set(1.1,1.1);
 const wash=tx.wash;
 const bay=[0,1,2].map(()=>({wall:M({color:'#8d8069',emissiveMap:wash,roughness:.95}),trim:M({color:'#b5ad9c',emissiveMap:wash,roughness:.7})}));
@@ -121,7 +133,7 @@ const moon=new T.Mesh(pln(6.4,6.4),new T.MeshBasicMaterial({map:tx.moon,transpar
 const mh=new T.Mesh(pln(22,22),new T.MeshBasicMaterial({map:X.radial([[0,'rgba(220,228,214,.5)'],[.3,'rgba(170,200,196,.2)'],[1,'rgba(120,170,170,0)']]),transparent:true,depthWrite:false,blending:T.AdditiveBlending}));mh.position.set(-19.2,20.6,-26.5);mh.lookAt(0,2,18);S.add(mh);
 // paper lanterns that sway
 const sway=[];const lg=lathe([[.02,-.24],[.12,-.21],[.21,-.1],[.235,0],[.21,.1],[.12,.21],[.02,.24]],18);
-[['#e8762a',-4.3],['#a3264a',-2.9],['#e9b92c',-1.4],['#e8762a',.1],['#a3264a',1.6],['#e9b92c',3]].forEach(([c,x],i)=>{const g=new T.Group();g.position.set(x,3.85,2.7);const a=new T.Mesh(lg,new T.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:.75,roughness:.9}));a.position.y=-.5-i%2*.18;const s=new T.Mesh(cyl(.005,.005,.5,4),m.dark);s.position.y=-.2;const t=new T.Mesh(cyl(.012,.03,.22,6),new T.MeshStandardMaterial({color:c}));t.position.y=a.position.y-.34;g.add(a,s,t);S.add(g);sway.push([g,i*1.3])});
+[['#e8762a',-4.3],['#a3264a',-2.9],['#e9b92c',-1.4],['#e8762a',.1],['#a3264a',1.6],['#e9b92c',3]].forEach(([c,x],i)=>{const g=new T.Group();g.position.set(x,3.85,2.7);const a=new T.Mesh(lg,new T.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:1.9,roughness:.9}));a.position.y=-.5-i%2*.18;const s=new T.Mesh(cyl(.005,.005,.5,4),m.dark);s.position.y=-.2;const t=new T.Mesh(cyl(.012,.03,.22,6),new T.MeshStandardMaterial({color:c}));t.position.y=a.position.y-.34;g.add(a,s,t);S.add(g);sway.push([g,i*1.3])});
 
 // ================= INSIDE (floor sits at .9) =================
 const I=new Batch(.9),U=new Batch(.9),D={},K={},TB=[];let i=I;U.at(0,0,0);
@@ -237,7 +249,7 @@ function aim(){if(mode)return aimSeat();let u=api.progress();const cuts=api.stil
  else{path[k].getPoint(s,want.p);want.yaw=T.MathUtils.lerp(stops[k].yaw,stops[k+1].yaw,k==1?T.MathUtils.smoothstep(f,.66,1):s);want.pit=T.MathUtils.lerp(stops[k].pit,stops[k+1].pit,s);
   const tall=Math.max(0,1-cam.aspect);if(u<1)want.p.z+=tall*14*(1-s);if(u>3)want.p.add(V(.35,.42,.2).multiplyScalar(tall*s*1.2))}
  snap=snap||cuts;return u}
-function resize(){const r=canvas.parentElement.getBoundingClientRect();W=Math.max(1,r.width|0);Hh=Math.max(1,r.height|0);R.setSize(W,Hh,false);cam.aspect=W/Hh;offT=api.offset();off=[...offT];lens(1);dirty=3;snap=true}
+function resize(){const r=canvas.parentElement.getBoundingClientRect();W=Math.max(1,r.width|0);Hh=Math.max(1,r.height|0);R.setSize(W,Hh,false);composer.setSize(W,Hh);cam.aspect=W/Hh;offT=api.offset();off=[...offT];lens(1);dirty=3;snap=true}
 function lens(e){const f=fovW();fovT=fovT?fovT+(f-fovT)*e:f;off[0]+=(offT[0]-off[0])*e;off[1]+=(offT[1]-off[1])*e;cam.fov=fovT;cam.setViewOffset(W,Hh,-off[0]*W,off[1]*Hh,W,Hh);cam.updateProjectionMatrix()}
 let last=0,slow=0,vis=true,first=true;
 function frame(t){requestAnimationFrame(frame);if(!vis||document.hidden){last=t;return}const dt=Math.min(mode?.12:.05,(t-last)/1000||.016);const raw=t-last;last=t;
@@ -250,8 +262,9 @@ function frame(t){requestAnimationFrame(frame);if(!vis||document.hidden){last=t;
  const inn=T.MathUtils.smoothstep(-cur.p.z,-4,1),fl=mode?floor:0;hemi.intensity=mode=='pick'?1:fl==1?.95:fl==3?.55:.5+inn*.12;hemi.color.set('#9fc3d6').lerp(C(fl==1?'#f4f7fb':fl==3?'#b9cfe0':'#fff0dc'),mode?1:inn);
  const doll=mode=='pick'||(mode=='sit'&&cur.p.y>4.2),street=!doll&&fl==0;F.forEach((f,k)=>{if(f){f.g.visible=k==fl;f.roof.forEach(q=>q.visible=k==fl&&!doll)}});extG.visible=street;H.forEach(h=>h.visible=street);sway.forEach(([g])=>g.visible=street);kerb.visible=street;heroCh.visible=!!mode;
  refl.visible=under.visible=road.visible=moon.visible=mh.visible=!mode&&cur.p.z>0;TB.forEach(t=>t.tag.visible=mode=='pick'&&t.f==floor);if(mv&&fl==1)F[1].flames.scale.y=1+Math.sin(t*.021)*.0016;
- R.render(S,cam);if(first){first=false;api.ready()}
- if(raw>34&&raw<200)slow++;else slow=Math.max(0,slow-.5);if(slow>45&&dpr>.8){dpr=Math.max(.8,dpr*.8);R.setPixelRatio(dpr);R.setSize(W,Hh,false);slow=0}}
+ bloom.strength=street?.48:.18;S.fog.density=street?.015:0;
+ composer.render();if(first){first=false;api.ready()}
+ if(raw>34&&raw<200)slow++;else slow=Math.max(0,slow-.5);if(slow>45&&dpr>.8){dpr=Math.max(.8,dpr*.8);R.setPixelRatio(dpr);R.setSize(W,Hh,false);composer.setSize(W,Hh);slow=0}}
 light('tiranga');
 // ---- serving. Each ordered dish is a model that glides down on to the table.
 function build(kind,o){i=new Batch(0);i.at(0,0,0);(K[kind]||K.curry)(o||{});const g=i.build();i=I;return g}

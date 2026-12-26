@@ -73,3 +73,30 @@ html[data-size=l] .cats,html[data-size=xl] .cats{display:none}html[data-size=l] 
 @media(min-width:2200px){html:not([data-size]){font-size:150%}.wrap{max-width:1700px}.card{max-width:1900px}.panel{width:600px}.brand img{width:80px}:root{--hd:100px}}
 @media(max-width:760px){html[data-size=l] .brand span,html[data-size=xl] .brand span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}html[data-size] .burger{font-size:.8rem}}
 @media print{.walk,.quick,.tools,.mfilter,.cats,.visit form,.burger{display:none!important}}
+/* ---- enhancements ---- */
+/* bouncing scroll arrow in hero */
+.scroll-arrow{display:inline-block;margin-left:.3em}
+@media(prefers-reduced-motion:no-preference){html:not([data-still]) .scroll-arrow{animation:bob 1.8s ease-in-out infinite}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+/* buffet price callout */
+.price-emph{font-size:1.08em;font-weight:700;color:var(--cream)}
+/* star rating */
+.stars{color:#f5a516;font-size:1.15em;letter-spacing:.1em;vertical-align:-.06em}
+.rating-row strong{font-size:1.2em}
+.rating-label{font-size:.88em;opacity:.85}
+.rating-link{color:#bfeadd;text-decoration:none}.rating-link:hover{text-decoration:underline}
+/* blockquote mint accent */
+.founder blockquote{padding-left:1.1em;border-left:3px solid var(--mint)}
+/* floors hover */
+.floors li{transition:background .15s}
+.floors li:hover{background:var(--mint-pale)}
+/* FAQ accordion +/− indicator */
+.faq summary{padding-right:2.6em;position:relative}
+.faq details summary::after{content:'+';position:absolute;right:.1em;top:.85em;font:400 1.4rem/1 Marcellus,serif;color:var(--act);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+/* scroll reveal */
+@media(prefers-reduced-motion:no-preference){
+ .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+ .reveal.reveal-delay{transition-delay:.15s}
+ .reveal.in{opacity:1;transform:none}
+}
